@@ -1,0 +1,9 @@
+.venv/
+.env
+data/raw/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+data/dashboard/portfolio_test.csv
+.vscode/
+PROJECT_NOTES.md
