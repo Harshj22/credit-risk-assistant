@@ -2,7 +2,7 @@
 
 Predicts the probability that a loan applicant will default, explains the reasons behind the score, and writes a short plain-language report for the loan officer. A second page shows how the model behaves across a whole portfolio of customers.
 
-**Live app:** (https://credit-risk-assistant-j8jfccqncn99twk4v8rfzk.streamlit.app/)
+**Live app:** https://credit-risk-assistant-j8jfccqncn99twk4v8rfzk.streamlit.app/
 
 ![Risk result](docs/app_result.png)
 
