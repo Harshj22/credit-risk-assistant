@@ -36,9 +36,16 @@ DOWN_WORDS = re.compile(r"decreas|lower|reduc|drop|fall|fell")
 
 
 def get_client():
-    """Returns the Gemini client, or None if no key is found."""
+    """Returns the Gemini client, or None if no key is found.
+    The key comes from the .env file (local) or from Streamlit secrets (deployed)."""
     load_dotenv(ENV_PATH)
     key = os.getenv("GEMINI_API_KEY")
+    if not key:
+        try:
+            import streamlit as st
+            key = st.secrets["GEMINI_API_KEY"]
+        except Exception:
+            key = None
     if not key:
         return None
     return genai.Client(api_key=key)
